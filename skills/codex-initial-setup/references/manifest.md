@@ -44,6 +44,13 @@ Install with the Codex skill installer or equivalent direct GitHub download.
 | `triage` | `mattpocock/skills` | `skills/engineering/triage` | Issue triage |
 | `caveman` | `JuliusBrussee/caveman` | `skills/caveman` | Terse, token-efficient output mode |
 | `playwright-skill` | `lackeyjb/playwright-skill` | `skills/playwright-skill` | Playwright browser automation |
+| `code-review-graph` | `tirth8205/code-review-graph` | `code_review_graph/assets/code-review-graph` | Local structural code knowledge graph for compact exploration and review |
+| `world-brief` | `koala73/worldmonitor` | `antigravity-plugin/skills/world-brief` | Current global developments briefing |
+| `country-briefing` | `koala73/worldmonitor` | `antigravity-plugin/skills/country-briefing` | Country risk briefing |
+| `conflict-pulse` | `koala73/worldmonitor` | `antigravity-plugin/skills/conflict-pulse` | Active conflict and unrest summary |
+| `hazard-watch` | `koala73/worldmonitor` | `antigravity-plugin/skills/hazard-watch` | Earthquake, wildfire, and volcano monitoring |
+| `market-snapshot` | `koala73/worldmonitor` | `antigravity-plugin/skills/market-snapshot` | Equity, currency, and commodities snapshot |
+| `chokepoint-check` | `koala73/worldmonitor` | `antigravity-plugin/skills/chokepoint-check` | Maritime chokepoint disruption check |
 
 ## Plugins
 

@@ -57,7 +57,14 @@ $skills = @(
     @{ Repository = 'mattpocock/skills'; Path = 'skills/productivity/handoff' },
     @{ Repository = 'mattpocock/skills'; Path = 'skills/engineering/triage' },
     @{ Repository = 'JuliusBrussee/caveman'; Path = 'skills/caveman' },
-    @{ Repository = 'lackeyjb/playwright-skill'; Path = 'skills/playwright-skill' }
+    @{ Repository = 'lackeyjb/playwright-skill'; Path = 'skills/playwright-skill' },
+    @{ Repository = 'tirth8205/code-review-graph'; Path = 'code_review_graph/assets/code-review-graph' },
+    @{ Repository = 'koala73/worldmonitor'; Path = 'antigravity-plugin/skills/world-brief' },
+    @{ Repository = 'koala73/worldmonitor'; Path = 'antigravity-plugin/skills/country-briefing' },
+    @{ Repository = 'koala73/worldmonitor'; Path = 'antigravity-plugin/skills/conflict-pulse' },
+    @{ Repository = 'koala73/worldmonitor'; Path = 'antigravity-plugin/skills/hazard-watch' },
+    @{ Repository = 'koala73/worldmonitor'; Path = 'antigravity-plugin/skills/market-snapshot' },
+    @{ Repository = 'koala73/worldmonitor'; Path = 'antigravity-plugin/skills/chokepoint-check' }
 )
 
 $anthropicSkills = @(

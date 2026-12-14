@@ -17,13 +17,15 @@ See [`skills/codex-initial-setup/references/runtime-prerequisites.md`](skills/co
 
 ### Skills
 
-The manifest includes 38 skills:
+The manifest includes 45 skills:
 
 - Engineering and workflow: `ask-matt`, `using-superpowers`, `karpathy-guidelines`, `ponytail`, `gstack`, `thinking-out-loud`, `find-skills`, `grill-me`, `grill-with-docs`, `improve-codebase-architecture`, `tdd`, `setup-matt-pocock-skills`, `handoff`, and `triage`.
 - Anthropic official skills: document, presentation, spreadsheet, PDF, frontend design, MCP, and related productivity skills.
 - Design: `frontend-design`, `ui-ux-pro-max`, and Figma-related plugin skills.
 - Browser and automation: `core` and `playwright-skill`.
 - Content and efficiency: `cangjie-skill` and `caveman`.
+- Code intelligence: `code-review-graph`.
+- Global monitoring: `world-brief`, `country-briefing`, `conflict-pulse`, `hazard-watch`, `market-snapshot`, and `chokepoint-check`.
 
 The exact source repository and path for each skill is listed in [`skills/codex-initial-setup/references/manifest.md`](skills/codex-initial-setup/references/manifest.md).
 

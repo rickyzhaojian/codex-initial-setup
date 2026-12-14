@@ -4,6 +4,17 @@ A reproducible Codex configuration package containing the selected skills, plugi
 
 ## What This Installs
 
+### Runtime Prerequisites
+
+Installs or verifies:
+
+- `Obsidian`
+- `Python` 3.12
+- `Node.js` LTS
+- `Git`
+
+See [`skills/codex-initial-setup/references/runtime-prerequisites.md`](skills/codex-initial-setup/references/runtime-prerequisites.md).
+
 ### Skills
 
 The manifest includes 38 skills:
@@ -37,6 +48,14 @@ Full text is in [`skills/codex-initial-setup/references/global-instructions.md`]
 
 ## Install
 
+### 0. Install runtime prerequisites on Windows
+
+```powershell
+powershell -ExecutionPolicy Bypass -File .\skills\codex-initial-setup\scripts\install-runtime-windows.ps1
+```
+
+The script uses `winget` and skips tools that are already available.
+
 ### 1. Install the skill
 
 ```powershell
@@ -51,7 +70,7 @@ python "$HOME\.codex\skills\.system\skill-installer\scripts\install-skill-from-g
 powershell -ExecutionPolicy Bypass -File "$HOME\.codex\skills\codex-initial-setup\scripts\install-windows.ps1"
 ```
 
-The script installs the listed skills and appends the global instructions. Plugin installation remains manual because plugin marketplaces and authentication can vary by machine.
+The script installs the listed skills and appends the global instructions. Add `-InstallRuntimePrerequisites` to also install Obsidian, Python, Node.js, and Git. Plugin installation remains manual because plugin marketplaces and authentication can vary by machine.
 
 ### 3. Install plugins
 

@@ -1,8 +1,36 @@
 param(
-    [string]$CodexHome = "$HOME\.codex"
+    [string]$CodexHome = "$HOME\.codex",
+    [switch]$InstallRuntimePrerequisites
 )
 
 $ErrorActionPreference = 'Stop'
+
+function Test-Command {
+    param([string]$Name)
+    return [bool](Get-Command $Name -ErrorAction SilentlyContinue)
+}
+
+if ($InstallRuntimePrerequisites) {
+    if (-not (Test-Command winget)) {
+        throw 'winget is required for runtime prerequisite installation.'
+    }
+
+    $packages = @(
+        @{ Id = 'Git.Git'; Command = 'git'; Name = 'Git' },
+        @{ Id = 'Python.Python.3.12'; Command = 'python'; Name = 'Python 3.12' },
+        @{ Id = 'OpenJS.NodeJS.LTS'; Command = 'node'; Name = 'Node.js LTS' },
+        @{ Id = 'Obsidian.Obsidian'; Command = 'obsidian'; Name = 'Obsidian' }
+    )
+
+    foreach ($package in $packages) {
+        if (Test-Command $package.Command) {
+            Write-Host "$($package.Name) is already available."
+        } else {
+            Write-Host "Installing $($package.Name)..."
+            winget install --id $package.Id -e --source winget
+        }
+    }
+}
 $skillsRoot = Join-Path $CodexHome 'skills'
 $installer = Join-Path $skillsRoot '.system\skill-installer\scripts\install-skill-from-github.py'
 
